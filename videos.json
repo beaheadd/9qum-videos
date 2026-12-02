@@ -4595,6 +4595,22 @@
    "height": 1280
   },
   {
+   "course": "welcome",
+   "lang": "ky",
+   "lesson": 0,
+   "lesson_id": "welcome",
+   "module": 0,
+   "title": "9qum эмнелерди жасай алат — 1 мүнөттө",
+   "youtube_title": "9qum эмнелерди жасай алат — 1 мүнөттө",
+   "description": "",
+   "duration_sec": 59.6,
+   "video_url": "https://raw.githubusercontent.com/beaheadd/9qum-videos/main/welcome/ky.mp4",
+   "cover_url": "https://raw.githubusercontent.com/beaheadd/9qum-videos/main/welcome/ky.jpg",
+   "video_bytes": 6454713,
+   "width": 720,
+   "height": 1280
+  },
+  {
    "course": "togyz",
    "lang": "uz",
    "lesson": 1,
