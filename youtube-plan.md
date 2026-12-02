@@ -54,7 +54,7 @@
 - chess · ru · урок 3/28 — Шахматы с нуля · Урок 3. Слон (публикация 15:00 UTC)
 - togyz · kk · урок 3/24 — Тоғызқұмалақ нөлден · 3-сабақ. Құмалақ біреу болса (публикация 13:00 UTC)
 - oware · en · урок 3/28 — Oware from Scratch · Lesson 3. Seeds go over to the opponent (публикация 17:00 UTC)
-- mangala · tr · урок 3/34 — Sıfırdan Mangala · Ders 3. Tek taş bütünüyle gider (публикация 16:00 UTC)
+- mangala · tr · урок 3/34 — Sıfırdan Mangala · Ders 3. Tek taş yan kuyuya geçer (публикация 16:00 UTC)
 - chess · es · урок 3/28 — Ajedrez desde cero · Lección 3. El alfil (публикация 17:00 UTC)
 - togyz · ky · урок 3/24 — Тогуз коргоол нөлдөн · 3-сабак. Бир гана коргоол болсо (публикация 13:00 UTC)
 - chess · fr · урок 3/28 — Les échecs de zéro · Leçon 3. Le fou (публикация 17:00 UTC)
@@ -616,7 +616,7 @@
 
 ## 2027-01-23
 - chess · ru · урок 27/28 — Шахматы с нуля · Урок 27. Пешка идёт в ферзи: квадрат и оппозиция (публикация 15:00 UTC)
-- mangala · tr · урок 27/34 — Sıfırdan Mangala · Ders 27. Sakin hamle küçük almadan iyidir (публикация 16:00 UTC)
+- mangala · tr · урок 27/34 — Sıfırdan Mangala · Ders 27. Sakin hamle küçük bir almadan güçlüdür (публикация 16:00 UTC)
 - chess · en · урок 27/28 — Chess from Scratch · Lesson 27. Queening a pawn: the square and the opposition (публикация 17:00 UTC)
 - oware · ru · урок 27/28 — Овари с нуля · Урок 27. Ритуал перед ходом (публикация 15:00 UTC)
 - chess · tr · урок 27/28 — Sıfırdan Satranç · Ders 27. Piyonu vezire çıkarmak: kare ve opozisyon (публикация 16:00 UTC)

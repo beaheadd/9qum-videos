@@ -309,7 +309,7 @@
    "lesson": 2,
    "of": 34,
    "youtube_title": "Sıfırdan Mangala · Ders 2. Taş dağıtma: ilk taş evde kalır",
-   "description": "Mangalada hamle, taş dağıtmaktır. Temel kural: ilk taş evde kalır.\n\nBu derste:\n• kuyudaki bütün taşları alın\n• ilk taş aynı kuyuya geri konur\n• kalanlar birer birer sağa\n\nDers 2 görevleri: 9qum.com → Öğren\nMangalayı insanlarla ve yapay zekâyla oynayın: https://9qum.com\n\n← Ders 1: Mangala tahtası\n→ Ders 3: Tek taş bütünüyle gider\n\n«Sıfırdan Mangala»: 34 kısa ders, tahtadan ve taş dağıtmadan almaya, savunmaya ve oyun sonuna kadar. Dersleri 9qum’un yapay zekâ antrenörü Eldar veriyor.\n\n#mangala #mangalaoyunu #9qum #zekaoyunları #akıloyunları #eğitim",
+   "description": "Mangalada hamle, taş dağıtmaktır. Temel kural: ilk taş evde kalır.\n\nBu derste:\n• kuyudaki bütün taşları alın\n• ilk taş aynı kuyuya geri konur\n• kalanlar birer birer sağa\n\nDers 2 görevleri: 9qum.com → Öğren\nMangalayı insanlarla ve yapay zekâyla oynayın: https://9qum.com\n\n← Ders 1: Mangala tahtası\n→ Ders 3: Tek taş yan kuyuya geçer\n\n«Sıfırdan Mangala»: 34 kısa ders, tahtadan ve taş dağıtmadan almaya, savunmaya ve oyun sonuna kadar. Dersleri 9qum’un yapay zekâ antrenörü Eldar veriyor.\n\n#mangala #mangalaoyunu #9qum #zekaoyunları #akıloyunları #eğitim",
    "video_url": "https://raw.githubusercontent.com/beaheadd/9qum-videos/main/mangala/tr/02.mp4",
    "cover_url": "https://raw.githubusercontent.com/beaheadd/9qum-videos/main/mangala/tr/02.jpg",
    "playlist": "mangala-tr"
@@ -568,8 +568,8 @@
    "lang": "tr",
    "lesson": 3,
    "of": 34,
-   "youtube_title": "Sıfırdan Mangala · Ders 3. Tek taş bütünüyle gider",
-   "description": "İstisna: kuyuda yalnızca bir taş varsa, bütünüyle gider.\n\nBu derste:\n• tek taş bir sonraki kuyuya\n• kuyu boşalır\n• görev: hangi iki hamle S5’e ulaşır\n\nDers 3 görevleri: 9qum.com → Öğren\nMangalayı insanlarla ve yapay zekâyla oynayın: https://9qum.com\n\n← Ders 2: Taş dağıtma: ilk taş evde kalır\n→ Ders 4: Son taş nereye düşer\n\n«Sıfırdan Mangala»: 34 kısa ders, tahtadan ve taş dağıtmadan almaya, savunmaya ve oyun sonuna kadar. Dersleri 9qum’un yapay zekâ antrenörü Eldar veriyor.\n\n#mangala #mangalaoyunu #9qum #zekaoyunları #akıloyunları #eğitim",
+   "youtube_title": "Sıfırdan Mangala · Ders 3. Tek taş yan kuyuya geçer",
+   "description": "İstisna: kuyuda yalnızca bir taş varsa, yan kuyuya geçer.\n\nBu derste:\n• tek taş bir sonraki kuyuya\n• kuyu boşalır\n• görev: hangi iki hamle S5’e ulaşır\n\nDers 3 görevleri: 9qum.com → Öğren\nMangalayı insanlarla ve yapay zekâyla oynayın: https://9qum.com\n\n← Ders 2: Taş dağıtma: ilk taş evde kalır\n→ Ders 4: Son taş nereye düşer\n\n«Sıfırdan Mangala»: 34 kısa ders, tahtadan ve taş dağıtmadan almaya, savunmaya ve oyun sonuna kadar. Dersleri 9qum’un yapay zekâ antrenörü Eldar veriyor.\n\n#mangala #mangalaoyunu #9qum #zekaoyunları #akıloyunları #eğitim",
    "video_url": "https://raw.githubusercontent.com/beaheadd/9qum-videos/main/mangala/tr/03.mp4",
    "cover_url": "https://raw.githubusercontent.com/beaheadd/9qum-videos/main/mangala/tr/03.jpg",
    "playlist": "mangala-tr"
@@ -829,7 +829,7 @@
    "lesson": 4,
    "of": 34,
    "youtube_title": "Sıfırdan Mangala · Ders 4. Son taş nereye düşer",
-   "description": "Son taşın nereye düşeceğini iki saniyede hesaplayın.\n\nBu derste:\n• yol: kuyular, hazine, rakibin sırası\n• formül: numara + taş − 1\n• yolda hazine olan görev\n\nDers 4 görevleri: 9qum.com → Öğren\nMangalayı insanlarla ve yapay zekâyla oynayın: https://9qum.com\n\n← Ders 3: Tek taş bütünüyle gider\n→ Ders 5: Yolda hazineye bir taş\n\n«Sıfırdan Mangala»: 34 kısa ders, tahtadan ve taş dağıtmadan almaya, savunmaya ve oyun sonuna kadar. Dersleri 9qum’un yapay zekâ antrenörü Eldar veriyor.\n\n#mangala #mangalaoyunu #9qum #zekaoyunları #akıloyunları #eğitim",
+   "description": "Son taşın nereye düşeceğini iki saniyede hesaplayın.\n\nBu derste:\n• yol: kuyular, hazine, rakibin sırası\n• formül: numara + taş − 1 (birden fazla taş varsa)\n• yolda hazine olan görev\n\nDers 4 görevleri: 9qum.com → Öğren\nMangalayı insanlarla ve yapay zekâyla oynayın: https://9qum.com\n\n← Ders 3: Tek taş yan kuyuya geçer\n→ Ders 5: Yolda hazineye bir taş\n\n«Sıfırdan Mangala»: 34 kısa ders, tahtadan ve taş dağıtmadan almaya, savunmaya ve oyun sonuna kadar. Dersleri 9qum’un yapay zekâ antrenörü Eldar veriyor.\n\n#mangala #mangalaoyunu #9qum #zekaoyunları #akıloyunları #eğitim",
    "video_url": "https://raw.githubusercontent.com/beaheadd/9qum-videos/main/mangala/tr/04.mp4",
    "cover_url": "https://raw.githubusercontent.com/beaheadd/9qum-videos/main/mangala/tr/04.jpg",
    "playlist": "mangala-tr"
@@ -1024,7 +1024,7 @@
    "lesson": 4,
    "of": 34,
    "youtube_title": "Мангала с нуля · Урок 4. Где ляжет последний камень",
-   "description": "Где ляжет последний камень — считаем за две секунды.\n\nВ этом уроке:\n• путь: лунки, казан, ряд соперника\n• формула: номер + камни − 1\n• задача с казаном на пути\n\nЗадания к уроку 4 — на 9qum.com → Учёба\nИграйте в мангалу с людьми и с ИИ: https://9qum.com\n\n← Урок 3: Один камень уходит целиком\n→ Урок 5: Камень в казан по пути\n\nКурс «Мангала с нуля» — 34 коротких урока: от доски и посева до взятий, защиты и концовки. Ведёт Эльдар, ИИ-тренер 9qum.\n\n#мангала #mangala #9qum #логическиеигры #настольныеигры #обучение",
+   "description": "Где ляжет последний камень — считаем за две секунды.\n\nВ этом уроке:\n• путь: лунки, казан, ряд соперника\n• формула: номер + камни − 1 (если камней больше одного)\n• задача с казаном на пути\n\nЗадания к уроку 4 — на 9qum.com → Учёба\nИграйте в мангалу с людьми и с ИИ: https://9qum.com\n\n← Урок 3: Один камень уходит целиком\n→ Урок 5: Камень в казан по пути\n\nКурс «Мангала с нуля» — 34 коротких урока: от доски и посева до взятий, защиты и концовки. Ведёт Эльдар, ИИ-тренер 9qum.\n\n#мангала #mangala #9qum #логическиеигры #настольныеигры #обучение",
    "video_url": "https://raw.githubusercontent.com/beaheadd/9qum-videos/main/mangala/ru/04.mp4",
    "cover_url": "https://raw.githubusercontent.com/beaheadd/9qum-videos/main/mangala/ru/04.jpg",
    "playlist": "mangala-ru"
@@ -3169,7 +3169,7 @@
    "lesson": 13,
    "of": 34,
    "youtube_title": "Sıfırdan Mangala · Ders 13. Karşıdaki kuyu boşsa",
-   "description": "Karşıdaki kuyu boşsa alma yoktur.\n\nBu derste:\n• taş sadece orada kalır\n• boş kuyu mu, çift mi: seçim\n• sık yapılan hata\n\nDers 13 görevleri: 9qum.com → Öğren\nMangalayı insanlarla ve yapay zekâyla oynayın: https://9qum.com\n\n← Ders 12: Kim kimin karşısında\n→ Ders 14: Hangi alma daha iyi\n\n«Sıfırdan Mangala»: 34 kısa ders, tahtadan ve taş dağıtmadan almaya, savunmaya ve oyun sonuna kadar. Dersleri 9qum’un yapay zekâ antrenörü Eldar veriyor.\n\n#mangala #mangalaoyunu #9qum #zekaoyunları #akıloyunları #eğitim",
+   "description": "Karşıdaki kuyu boşsa alma yoktur.\n\nBu derste:\n• taş sadece orada kalır\n• boş kuyu mu, çift mi: seçim\n\nDers 13 görevleri: 9qum.com → Öğren\nMangalayı insanlarla ve yapay zekâyla oynayın: https://9qum.com\n\n← Ders 12: Kim kimin karşısında\n→ Ders 14: Hangi alma daha iyi\n\n«Sıfırdan Mangala»: 34 kısa ders, tahtadan ve taş dağıtmadan almaya, savunmaya ve oyun sonuna kadar. Dersleri 9qum’un yapay zekâ antrenörü Eldar veriyor.\n\n#mangala #mangalaoyunu #9qum #zekaoyunları #akıloyunları #eğitim",
    "video_url": "https://raw.githubusercontent.com/beaheadd/9qum-videos/main/mangala/tr/13.mp4",
    "cover_url": "https://raw.githubusercontent.com/beaheadd/9qum-videos/main/mangala/tr/13.jpg",
    "playlist": "mangala-tr"
@@ -3364,7 +3364,7 @@
    "lesson": 13,
    "of": 34,
    "youtube_title": "Мангала с нуля · Урок 13. Когда напротив пусто",
-   "description": "Когда напротив пусто — взятия нет.\n\nВ этом уроке:\n• камень просто остаётся\n• выбор между пустой и чётным\n• типичная ошибка\n\nЗадания к уроку 13 — на 9qum.com → Учёба\nИграйте в мангалу с людьми и с ИИ: https://9qum.com\n\n← Урок 12: Кто напротив\n→ Урок 14: Какое взятие лучше\n\nКурс «Мангала с нуля» — 34 коротких урока: от доски и посева до взятий, защиты и концовки. Ведёт Эльдар, ИИ-тренер 9qum.\n\n#мангала #mangala #9qum #логическиеигры #настольныеигры #обучение",
+   "description": "Когда напротив пусто — взятия нет.\n\nВ этом уроке:\n• камень просто остаётся\n• выбор между пустой и чётным\n\nЗадания к уроку 13 — на 9qum.com → Учёба\nИграйте в мангалу с людьми и с ИИ: https://9qum.com\n\n← Урок 12: Кто напротив\n→ Урок 14: Какое взятие лучше\n\nКурс «Мангала с нуля» — 34 коротких урока: от доски и посева до взятий, защиты и концовки. Ведёт Эльдар, ИИ-тренер 9qum.\n\n#мангала #mangala #9qum #логическиеигры #настольныеигры #обучение",
    "video_url": "https://raw.githubusercontent.com/beaheadd/9qum-videos/main/mangala/ru/13.mp4",
    "cover_url": "https://raw.githubusercontent.com/beaheadd/9qum-videos/main/mangala/ru/13.jpg",
    "playlist": "mangala-ru"
@@ -6497,7 +6497,7 @@
    "lesson": 26,
    "of": 34,
    "youtube_title": "Sıfırdan Mangala · Ders 26. Onun zincirini beslemeyin",
-   "description": "Rakibin ek hamle zincirini beslemeyin.\n\nBu derste:\n• rakibin hazinesinin önündeki kuyular\n• onları kendi taş dağıtmanızla bozun\n• yenilerini yaratmayın\n\nDers 26 görevleri: 9qum.com → Öğren\nMangalayı insanlarla ve yapay zekâyla oynayın: https://9qum.com\n\n← Ders 25: Büyük kuyu\n→ Ders 27: Sakin hamle küçük almadan iyidir\n\n«Sıfırdan Mangala»: 34 kısa ders, tahtadan ve taş dağıtmadan almaya, savunmaya ve oyun sonuna kadar. Dersleri 9qum’un yapay zekâ antrenörü Eldar veriyor.\n\n#mangala #mangalaoyunu #9qum #zekaoyunları #akıloyunları #eğitim",
+   "description": "Rakibin ek hamle zincirini beslemeyin.\n\nBu derste:\n• rakibin hazinesinin önündeki kuyular\n• onları kendi taş dağıtmanızla bozun\n• yenilerini yaratmayın\n\nDers 26 görevleri: 9qum.com → Öğren\nMangalayı insanlarla ve yapay zekâyla oynayın: https://9qum.com\n\n← Ders 25: Büyük kuyu\n→ Ders 27: Sakin hamle küçük bir almadan güçlüdür\n\n«Sıfırdan Mangala»: 34 kısa ders, tahtadan ve taş dağıtmadan almaya, savunmaya ve oyun sonuna kadar. Dersleri 9qum’un yapay zekâ antrenörü Eldar veriyor.\n\n#mangala #mangalaoyunu #9qum #zekaoyunları #akıloyunları #eğitim",
    "video_url": "https://raw.githubusercontent.com/beaheadd/9qum-videos/main/mangala/tr/26.mp4",
    "cover_url": "https://raw.githubusercontent.com/beaheadd/9qum-videos/main/mangala/tr/26.jpg",
    "playlist": "mangala-tr"
@@ -6652,7 +6652,7 @@
    "lang": "tr",
    "lesson": 27,
    "of": 34,
-   "youtube_title": "Sıfırdan Mangala · Ders 27. Sakin hamle küçük almadan iyidir",
+   "youtube_title": "Sıfırdan Mangala · Ders 27. Sakin hamle küçük bir almadan güçlüdür",
    "description": "Sakin hamle küçük bir almadan daha güçlüdür.\n\nBu derste:\n• almadan ne zaman vazgeçmeli\n• büyük kuyuyu kurtarın\n• onun hazır hamlesini bozun\n\nDers 27 görevleri: 9qum.com → Öğren\nMangalayı insanlarla ve yapay zekâyla oynayın: https://9qum.com\n\n← Ders 26: Onun zincirini beslemeyin\n→ Ders 28: Sıranızı önce boşaltın — ve her şeyi alın\n\n«Sıfırdan Mangala»: 34 kısa ders, tahtadan ve taş dağıtmadan almaya, savunmaya ve oyun sonuna kadar. Dersleri 9qum’un yapay zekâ antrenörü Eldar veriyor.\n\n#mangala #mangalaoyunu #9qum #zekaoyunları #akıloyunları #eğitim",
    "video_url": "https://raw.githubusercontent.com/beaheadd/9qum-videos/main/mangala/tr/27.mp4",
    "cover_url": "https://raw.githubusercontent.com/beaheadd/9qum-videos/main/mangala/tr/27.jpg",
@@ -6796,7 +6796,7 @@
    "lesson": 28,
    "of": 34,
    "youtube_title": "Sıfırdan Mangala · Ders 28. Sıranızı önce boşaltın — ve her şeyi alın",
-   "description": "Sıranızı önce boşaltın — ve her şeyi alın.\n\nBu derste:\n• rakibin kalan taşlarını sayın\n• kendi sıranızı ne zaman boşaltmalı\n• onun son taşını almayın\n\nDers 28 görevleri: 9qum.com → Öğren\nMangalayı insanlarla ve yapay zekâyla oynayın: https://9qum.com\n\n← Ders 27: Sakin hamle küçük almadan iyidir\n→ Ders 29: Yarış: onun sırası boşalmadan yetişin\n\n«Sıfırdan Mangala»: 34 kısa ders, tahtadan ve taş dağıtmadan almaya, savunmaya ve oyun sonuna kadar. Dersleri 9qum’un yapay zekâ antrenörü Eldar veriyor.\n\n#mangala #mangalaoyunu #9qum #zekaoyunları #akıloyunları #eğitim",
+   "description": "Sıranızı önce boşaltın — ve her şeyi alın.\n\nBu derste:\n• rakibin kalan taşlarını sayın\n• kendi sıranızı ne zaman boşaltmalı\n• onun son taşını almayın\n\nDers 28 görevleri: 9qum.com → Öğren\nMangalayı insanlarla ve yapay zekâyla oynayın: https://9qum.com\n\n← Ders 27: Sakin hamle küçük bir almadan güçlüdür\n→ Ders 29: Yarış: onun sırası boşalmadan yetişin\n\n«Sıfırdan Mangala»: 34 kısa ders, tahtadan ve taş dağıtmadan almaya, savunmaya ve oyun sonuna kadar. Dersleri 9qum’un yapay zekâ antrenörü Eldar veriyor.\n\n#mangala #mangalaoyunu #9qum #zekaoyunları #akıloyunları #eğitim",
    "video_url": "https://raw.githubusercontent.com/beaheadd/9qum-videos/main/mangala/tr/28.mp4",
    "cover_url": "https://raw.githubusercontent.com/beaheadd/9qum-videos/main/mangala/tr/28.jpg",
    "playlist": "mangala-tr"
@@ -6978,7 +6978,7 @@
    "lesson": 33,
    "of": 34,
    "youtube_title": "Sıfırdan Mangala · Ders 33. Hamle öncesi kontrol listesi",
-   "description": "Hamle öncesi ritüel: beş soru.\n\nBu derste:\n• 25? hazine? alma? onun cevabı? sırayı hediye ediyor muyum?\n• açgözlü hamle ritüele karşı\n• gerçek bir oyundan bir pozisyonda en iyi hamle\n\nDers 33 görevleri: 9qum.com → Öğren\nMangalayı insanlarla ve yapay zekâyla oynayın: https://9qum.com\n\n← Ders 32: Açılış\n→ Ders 34: Final: Acemi’ye karşı galibiyet\n\n«Sıfırdan Mangala»: 34 kısa ders, tahtadan ve taş dağıtmadan almaya, savunmaya ve oyun sonuna kadar. Dersleri 9qum’un yapay zekâ antrenörü Eldar veriyor.\n\n#mangala #mangalaoyunu #9qum #zekaoyunları #akıloyunları #eğitim",
+   "description": "Hamle öncesi kontrol listesi: beş soru.\n\nBu derste:\n• 25? onun tehditleri? bedava hamleler? alınan − verilen? sakin hamle?\n• açgözlü hamle ritüele karşı\n• gerçek bir oyundan bir pozisyonda en iyi hamle\n\nDers 33 görevleri: 9qum.com → Öğren\nMangalayı insanlarla ve yapay zekâyla oynayın: https://9qum.com\n\n← Ders 32: Açılış\n→ Ders 34: Final: Acemi’ye karşı galibiyet\n\n«Sıfırdan Mangala»: 34 kısa ders, tahtadan ve taş dağıtmadan almaya, savunmaya ve oyun sonuna kadar. Dersleri 9qum’un yapay zekâ antrenörü Eldar veriyor.\n\n#mangala #mangalaoyunu #9qum #zekaoyunları #akıloyunları #eğitim",
    "video_url": "https://raw.githubusercontent.com/beaheadd/9qum-videos/main/mangala/tr/33.mp4",
    "cover_url": "https://raw.githubusercontent.com/beaheadd/9qum-videos/main/mangala/tr/33.jpg",
    "playlist": "mangala-tr"
@@ -6991,7 +6991,7 @@
    "lesson": 33,
    "of": 34,
    "youtube_title": "Мангала с нуля · Урок 33. Ритуал перед ходом",
-   "description": "Ритуал перед ходом: пять вопросов.\n\nВ этом уроке:\n• 25? казан? взятие? его ответ? не дарю ли ряд?\n• жадный ход против ритуала\n• лучший ход в позиции из партии\n\nЗадания к уроку 33 — на 9qum.com → Учёба\nИграйте в мангалу с людьми и с ИИ: https://9qum.com\n\n← Урок 32: Начало партии\n→ Урок 34: Итог: победа над новичком\n\nКурс «Мангала с нуля» — 34 коротких урока: от доски и посева до взятий, защиты и концовки. Ведёт Эльдар, ИИ-тренер 9qum.\n\n#мангала #mangala #9qum #логическиеигры #настольныеигры #обучение",
+   "description": "Ритуал перед ходом: пять вопросов.\n\nВ этом уроке:\n• 25? его удары? бесплатные ходы? взял − отдал? тихий ход?\n• жадный ход против ритуала\n• лучший ход в позиции из партии\n\nЗадания к уроку 33 — на 9qum.com → Учёба\nИграйте в мангалу с людьми и с ИИ: https://9qum.com\n\n← Урок 32: Начало партии\n→ Урок 34: Итог: победа над новичком\n\nКурс «Мангала с нуля» — 34 коротких урока: от доски и посева до взятий, защиты и концовки. Ведёт Эльдар, ИИ-тренер 9qum.\n\n#мангала #mangala #9qum #логическиеигры #настольныеигры #обучение",
    "video_url": "https://raw.githubusercontent.com/beaheadd/9qum-videos/main/mangala/ru/33.mp4",
    "cover_url": "https://raw.githubusercontent.com/beaheadd/9qum-videos/main/mangala/ru/33.jpg",
    "playlist": "mangala-ru"
