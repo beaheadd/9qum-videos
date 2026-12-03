@@ -62,7 +62,7 @@
    "lesson": 1,
    "of": 30,
    "youtube_title": "Kalah (Mancala) from Scratch · Lesson 1. The Kalah board",
-   "description": "Lesson one: meet the Kalah board, the game many people know as Mancala.\n\nIn this lesson:\n• your row Y1–Y6 and your opponent's row O1–O6\n• opposite pits add up to 7\n• the two stores: where your stones go for good\n• 48 stones, 4 in each pit, 25 wins, 24:24 is a draw\n\nExercises: 9qum.com → Learn\nPlay Kalah with people and AI: https://9qum.com\n\nNext → Lesson 2: Sowing: all the stones, one by one\n\n“Kalah (Mancala) from Scratch”: 30 short lessons, from the board and sowing to extra moves, captures, defence and the endgame. Your AI coach is Eldar from 9qum.\n\n#mancala #kalah #9qum #boardgames #learntoplay",
+   "description": "Lesson one: meet the Kalah board, the game many people know as Mancala.\n\nIn this lesson:\n• your row Y1–Y6 and your opponent's row O1–O6\n• opposite pits add up to 7\n• the two stores: where your stones go for good\n• 48 stones, 4 in each pit, 25 wins, 24:24 is a draw\n\nExercises: 9qum.com → Learn\nThis lesson on the site: https://9qum.com/en/learn/kalah/board\nPlay Kalah with people and AI: https://9qum.com\n\nNext → Lesson 2: Sowing: all the stones, one by one\n\n“Kalah (Mancala) from Scratch”: 30 short lessons, from the board and sowing to extra moves, captures, defence and the endgame. Your AI coach is Eldar from 9qum.\n\n#mancala #kalah #9qum #boardgames #learntoplay",
    "video_url": "https://raw.githubusercontent.com/beaheadd/9qum-videos/main/kalah/en/01.mp4",
    "cover_url": "https://raw.githubusercontent.com/beaheadd/9qum-videos/main/kalah/en/01.jpg",
    "playlist": "kalah-en"
@@ -465,7 +465,7 @@
    "lesson": 2,
    "of": 30,
    "youtube_title": "Kalah (Mancala) from Scratch · Lesson 2. Sowing: all the stones, one by one",
-   "description": "A move in Kalah is sowing. Here is how to sow the right way.\n\nIn this lesson:\n• take ALL the stones from one of your pits\n• drop them one by one, starting with the next pit\n• you can only move from your own row, and you can't skip a turn\n\nExercises: 9qum.com → Learn\nPlay Kalah with people and AI: https://9qum.com\n\n← Lesson 1: The Kalah board\nNext → Lesson 3: Where the last stone lands\n\n“Kalah (Mancala) from Scratch”: 30 short lessons, from the board and sowing to extra moves, captures, defence and the endgame. Your AI coach is Eldar from 9qum.\n\n#mancala #kalah #9qum #boardgames #learntoplay",
+   "description": "A move in Kalah is sowing. Here is how to sow the right way.\n\nIn this lesson:\n• take ALL the stones from one of your pits\n• drop them one by one, starting with the next pit\n• you can only move from your own row, and you can't skip a turn\n\nExercises: 9qum.com → Learn\nThis lesson on the site: https://9qum.com/en/learn/kalah/sow\nPlay Kalah with people and AI: https://9qum.com\n\n← Lesson 1: The Kalah board\nNext → Lesson 3: Where the last stone lands\n\n“Kalah (Mancala) from Scratch”: 30 short lessons, from the board and sowing to extra moves, captures, defence and the endgame. Your AI coach is Eldar from 9qum.\n\n#mancala #kalah #9qum #boardgames #learntoplay",
    "video_url": "https://raw.githubusercontent.com/beaheadd/9qum-videos/main/kalah/en/02.mp4",
    "cover_url": "https://raw.githubusercontent.com/beaheadd/9qum-videos/main/kalah/en/02.jpg",
    "playlist": "kalah-en"
@@ -1024,7 +1024,7 @@
    "lesson": 3,
    "of": 30,
    "youtube_title": "Kalah (Mancala) from Scratch · Lesson 3. Where the last stone lands",
-   "description": "Where will the last stone land? Add two numbers and you know.\n\nIn this lesson:\n• pit number + stones = step\n• steps 1–6 are your pits, 7 is your store, 8–13 are your opponent's pits\n• examples: Y1 with 2, Y4 with 5, Y2 with 5\n\nExercises: 9qum.com → Learn\nPlay Kalah with people and AI: https://9qum.com\n\n← Lesson 2: Sowing: all the stones, one by one\nNext → Lesson 4: Past your store to the other side\n\n“Kalah (Mancala) from Scratch”: 30 short lessons, from the board and sowing to extra moves, captures, defence and the endgame. Your AI coach is Eldar from 9qum.\n\n#mancala #kalah #9qum #boardgames #learntoplay",
+   "description": "Where will the last stone land? Add two numbers and you know.\n\nIn this lesson:\n• pit number + stones = step\n• steps 1–6 are your pits, 7 is your store, 8–13 are your opponent's pits\n• examples: Y1 with 2, Y4 with 5, Y2 with 5\n\nExercises: 9qum.com → Learn\nThis lesson on the site: https://9qum.com/en/learn/kalah/count\nPlay Kalah with people and AI: https://9qum.com\n\n← Lesson 2: Sowing: all the stones, one by one\nNext → Lesson 4: Past your store to the other side\n\n“Kalah (Mancala) from Scratch”: 30 short lessons, from the board and sowing to extra moves, captures, defence and the endgame. Your AI coach is Eldar from 9qum.\n\n#mancala #kalah #9qum #boardgames #learntoplay",
    "video_url": "https://raw.githubusercontent.com/beaheadd/9qum-videos/main/kalah/en/03.mp4",
    "cover_url": "https://raw.githubusercontent.com/beaheadd/9qum-videos/main/kalah/en/03.jpg",
    "playlist": "kalah-en"
@@ -1362,7 +1362,7 @@
    "lesson": 4,
    "of": 30,
    "youtube_title": "Kalah (Mancala) from Scratch · Lesson 4. Past your store to the other side",
-   "description": "Every sowing that goes past your store gives you a stone for free.\n\nIn this lesson:\n• the path: Y6 → your store → O1…O6 → Y1\n• your opponent's store is skipped\n• a full lap is 13 places\n\nExercises: 9qum.com → Learn\nPlay Kalah with people and AI: https://9qum.com\n\n← Lesson 3: Where the last stone lands\nNext → Lesson 5: Last stone in your store: move again\n\n“Kalah (Mancala) from Scratch”: 30 short lessons, from the board and sowing to extra moves, captures, defence and the endgame. Your AI coach is Eldar from 9qum.\n\n#mancala #kalah #9qum #boardgames #learntoplay",
+   "description": "Every sowing that goes past your store gives you a stone for free.\n\nIn this lesson:\n• the path: Y6 → your store → O1…O6 → Y1\n• your opponent's store is skipped\n• a full lap is 13 places\n\nExercises: 9qum.com → Learn\nThis lesson on the site: https://9qum.com/en/learn/kalah/path\nPlay Kalah with people and AI: https://9qum.com\n\n← Lesson 3: Where the last stone lands\nNext → Lesson 5: Last stone in your store: move again\n\n“Kalah (Mancala) from Scratch”: 30 short lessons, from the board and sowing to extra moves, captures, defence and the endgame. Your AI coach is Eldar from 9qum.\n\n#mancala #kalah #9qum #boardgames #learntoplay",
    "video_url": "https://raw.githubusercontent.com/beaheadd/9qum-videos/main/kalah/en/04.mp4",
    "cover_url": "https://raw.githubusercontent.com/beaheadd/9qum-videos/main/kalah/en/04.jpg",
    "playlist": "kalah-en"
@@ -1752,7 +1752,7 @@
    "lesson": 5,
    "of": 30,
    "youtube_title": "Kalah (Mancala) from Scratch · Lesson 5. Last stone in your store: move again",
-   "description": "Land your last stone in your own store, and you move again.\n\nIn this lesson:\n• last stone in your store: you move again\n• pit number + stones must be exactly 7\n• Y1 needs 6 stones, Y2 needs 5 … Y6 needs 1\n• look for these moves first\n\nExercises: 9qum.com → Learn\nPlay Kalah with people and AI: https://9qum.com\n\n← Lesson 4: Past your store to the other side\nNext → Lesson 6: The ladder: every extra turn\n\n“Kalah (Mancala) from Scratch”: 30 short lessons, from the board and sowing to extra moves, captures, defence and the endgame. Your AI coach is Eldar from 9qum.\n\n#mancala #kalah #9qum #boardgames #learntoplay",
+   "description": "Land your last stone in your own store, and you move again.\n\nIn this lesson:\n• last stone in your store: you move again\n• pit number + stones must be exactly 7\n• Y1 needs 6 stones, Y2 needs 5 … Y6 needs 1\n• look for these moves first\n\nExercises: 9qum.com → Learn\nThis lesson on the site: https://9qum.com/en/learn/kalah/extra\nPlay Kalah with people and AI: https://9qum.com\n\n← Lesson 4: Past your store to the other side\nNext → Lesson 6: The ladder: every extra turn\n\n“Kalah (Mancala) from Scratch”: 30 short lessons, from the board and sowing to extra moves, captures, defence and the endgame. Your AI coach is Eldar from 9qum.\n\n#mancala #kalah #9qum #boardgames #learntoplay",
    "video_url": "https://raw.githubusercontent.com/beaheadd/9qum-videos/main/kalah/en/05.mp4",
    "cover_url": "https://raw.githubusercontent.com/beaheadd/9qum-videos/main/kalah/en/05.jpg",
    "playlist": "kalah-en"
@@ -2181,7 +2181,7 @@
    "lesson": 6,
    "of": 30,
    "youtube_title": "Kalah (Mancala) from Scratch · Lesson 6. The ladder: every extra turn",
-   "description": "Six, five, four, three, two, one: the ladder shows every extra turn on your row.\n\nIn this lesson:\n• the ladder: Y1–6, Y2–5, Y3–4, Y4–3, Y5–2, Y6–1\n• check your row from right to left\n• one stone off is a miss\n• there can be several extra-turn moves at once\n\nExercises: 9qum.com → Learn\nPlay Kalah with people and AI: https://9qum.com\n\n← Lesson 5: Last stone in your store: move again\nNext → Lesson 7: A chain: start with the nearest pit\n\n“Kalah (Mancala) from Scratch”: 30 short lessons, from the board and sowing to extra moves, captures, defence and the endgame. Your AI coach is Eldar from 9qum.\n\n#mancala #kalah #9qum #boardgames #learntoplay",
+   "description": "Six, five, four, three, two, one: the ladder shows every extra turn on your row.\n\nIn this lesson:\n• the ladder: Y1–6, Y2–5, Y3–4, Y4–3, Y5–2, Y6–1\n• check your row from right to left\n• one stone off is a miss\n• there can be several extra-turn moves at once\n\nExercises: 9qum.com → Learn\nThis lesson on the site: https://9qum.com/en/learn/kalah/ladder\nPlay Kalah with people and AI: https://9qum.com\n\n← Lesson 5: Last stone in your store: move again\nNext → Lesson 7: A chain: start with the nearest pit\n\n“Kalah (Mancala) from Scratch”: 30 short lessons, from the board and sowing to extra moves, captures, defence and the endgame. Your AI coach is Eldar from 9qum.\n\n#mancala #kalah #9qum #boardgames #learntoplay",
    "video_url": "https://raw.githubusercontent.com/beaheadd/9qum-videos/main/kalah/en/06.mp4",
    "cover_url": "https://raw.githubusercontent.com/beaheadd/9qum-videos/main/kalah/en/06.jpg",
    "playlist": "kalah-en"
@@ -2714,7 +2714,7 @@
    "lesson": 7,
    "of": 30,
    "youtube_title": "Kalah (Mancala) from Scratch · Lesson 7. A chain: start with the nearest pit",
-   "description": "Several extra-turn moves? Play them in the right order and get them all.\n\nIn this lesson:\n• start with the pit nearest your store\n• a pit on the left spoils the pits on its right\n• look again after every move\n• example: five moves in a row, +5 in your store\n\nExercises: 9qum.com → Learn\nPlay Kalah with people and AI: https://9qum.com\n\n← Lesson 6: The ladder: every extra turn\nNext → Lesson 8: Capture: your own empty pit\n\n“Kalah (Mancala) from Scratch”: 30 short lessons, from the board and sowing to extra moves, captures, defence and the endgame. Your AI coach is Eldar from 9qum.\n\n#mancala #kalah #9qum #boardgames #learntoplay",
+   "description": "Several extra-turn moves? Play them in the right order and get them all.\n\nIn this lesson:\n• start with the pit nearest your store\n• a pit on the left spoils the pits on its right\n• look again after every move\n• example: five moves in a row, +5 in your store\n\nExercises: 9qum.com → Learn\nThis lesson on the site: https://9qum.com/en/learn/kalah/chain\nPlay Kalah with people and AI: https://9qum.com\n\n← Lesson 6: The ladder: every extra turn\nNext → Lesson 8: Capture: your own empty pit\n\n“Kalah (Mancala) from Scratch”: 30 short lessons, from the board and sowing to extra moves, captures, defence and the endgame. Your AI coach is Eldar from 9qum.\n\n#mancala #kalah #9qum #boardgames #learntoplay",
    "video_url": "https://raw.githubusercontent.com/beaheadd/9qum-videos/main/kalah/en/07.mp4",
    "cover_url": "https://raw.githubusercontent.com/beaheadd/9qum-videos/main/kalah/en/07.jpg",
    "playlist": "kalah-en"
@@ -3052,7 +3052,7 @@
    "lesson": 8,
    "of": 30,
    "youtube_title": "Kalah (Mancala) from Scratch · Lesson 8. Capture: your own empty pit",
-   "description": "Drop your last stone into your own empty pit and take everything across from it.\n\nIn this lesson:\n• a capture: last stone in your own empty pit\n• you take the stones opposite + your own stone\n• examples: +3 and +4\n• no captures on your opponent's side\n\nExercises: 9qum.com → Learn\nPlay Kalah with people and AI: https://9qum.com\n\n← Lesson 7: A chain: start with the nearest pit\nNext → Lesson 9: What's opposite, and when it's empty\n\n“Kalah (Mancala) from Scratch”: 30 short lessons, from the board and sowing to extra moves, captures, defence and the endgame. Your AI coach is Eldar from 9qum.\n\n#mancala #kalah #9qum #boardgames #learntoplay",
+   "description": "Drop your last stone into your own empty pit and take everything across from it.\n\nIn this lesson:\n• a capture: last stone in your own empty pit\n• you take the stones opposite + your own stone\n• examples: +3 and +4\n• no captures on your opponent's side\n\nExercises: 9qum.com → Learn\nThis lesson on the site: https://9qum.com/en/learn/kalah/capture\nPlay Kalah with people and AI: https://9qum.com\n\n← Lesson 7: A chain: start with the nearest pit\nNext → Lesson 9: What's opposite, and when it's empty\n\n“Kalah (Mancala) from Scratch”: 30 short lessons, from the board and sowing to extra moves, captures, defence and the endgame. Your AI coach is Eldar from 9qum.\n\n#mancala #kalah #9qum #boardgames #learntoplay",
    "video_url": "https://raw.githubusercontent.com/beaheadd/9qum-videos/main/kalah/en/08.mp4",
    "cover_url": "https://raw.githubusercontent.com/beaheadd/9qum-videos/main/kalah/en/08.jpg",
    "playlist": "kalah-en"
@@ -3494,7 +3494,7 @@
    "lesson": 9,
    "of": 30,
    "youtube_title": "Kalah (Mancala) from Scratch · Lesson 9. What's opposite, and when it's empty",
-   "description": "An empty pit is not always a capture. Learn to check the pit opposite.\n\nIn this lesson:\n• opposite pairs add up to 7: Y1–O6, Y2–O5, Y3–O4\n• empty pit opposite: no capture, your stone stays\n• before a capture, check two things\n\nExercises: 9qum.com → Learn\nPlay Kalah with people and AI: https://9qum.com\n\n← Lesson 8: Capture: your own empty pit\nNext → Lesson 10: Which capture is bigger\n\n“Kalah (Mancala) from Scratch”: 30 short lessons, from the board and sowing to extra moves, captures, defence and the endgame. Your AI coach is Eldar from 9qum.\n\n#mancala #kalah #9qum #boardgames #learntoplay",
+   "description": "An empty pit is not always a capture. Learn to check the pit opposite.\n\nIn this lesson:\n• opposite pairs add up to 7: Y1–O6, Y2–O5, Y3–O4\n• empty pit opposite: no capture, your stone stays\n• before a capture, check two things\n\nExercises: 9qum.com → Learn\nThis lesson on the site: https://9qum.com/en/learn/kalah/opposite\nPlay Kalah with people and AI: https://9qum.com\n\n← Lesson 8: Capture: your own empty pit\nNext → Lesson 10: Which capture is bigger\n\n“Kalah (Mancala) from Scratch”: 30 short lessons, from the board and sowing to extra moves, captures, defence and the endgame. Your AI coach is Eldar from 9qum.\n\n#mancala #kalah #9qum #boardgames #learntoplay",
    "video_url": "https://raw.githubusercontent.com/beaheadd/9qum-videos/main/kalah/en/09.mp4",
    "cover_url": "https://raw.githubusercontent.com/beaheadd/9qum-videos/main/kalah/en/09.jpg",
    "playlist": "kalah-en"
