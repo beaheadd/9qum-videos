@@ -20,11 +20,11 @@ PER_DAY = int(args[args.index("--per-day") + 1]) if "--per-day" in args else 10
 COURSE_ORDER = ["chess", "togyz", "oware", "mangala", "kalah"]
 LANG_ORDER = {   # главные языки игры — первыми
     "chess": ["ru", "en", "es", "fr", "tr", "kk", "uz", "ky"],
-    "togyz": ["kk", "ru", "ky", "en", "uz", "tr", "es", "fr"],
+    "togyz": ["kk", "ru", "ky", "en", "uz", "tr", "es", "fr", "ko", "ur"],
     "oware": ["fr", "en", "ru", "kk", "es", "tr", "uz", "ky"],
     "mangala": ["tr", "ru", "en", "kk", "uz", "ky", "es", "fr"],
     "kalah": ["en", "ru", "es", "fr", "tr", "kk", "uz", "ky"]}
-PUBLISH_UTC = {"ru": "15:00", "kk": "13:00", "uz": "14:00", "ky": "13:00", "tr": "16:00", "en": "17:00", "es": "17:00", "fr": "17:00"}
+PUBLISH_UTC = {"ru": "15:00", "kk": "13:00", "uz": "14:00", "ky": "13:00", "tr": "16:00", "en": "17:00", "es": "17:00", "fr": "17:00", "ko": "10:00", "ur": "14:00"}
 
 V = json.load(open("videos.json"))["items"]
 done = {(x["course"], x["lang"], x["lesson"]) for x in (json.load(open("youtube-uploaded.json")) if os.path.exists("youtube-uploaded.json") else [])}
