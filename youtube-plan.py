@@ -4,7 +4,7 @@
 # Алгоритм (на каждый день):
 #   1. Потоки = все пары (курс, язык) из videos.json, кроме welcome; следующий урок потока = первый, которого нет в youtube-uploaded.json.
 #   2. Кандидаты сортируются: сначала те, кто меньше всего выложил (уравниваем языки), затем приоритет курса
-#      (шахматы → тоғызқұмалақ → овари → мангала), затем приоритет языка для этого курса (главные языки игры первыми).
+#      (шахматы → тоғызқұмалақ → овари → мангала → калах), затем приоритет языка для этого курса (главные языки игры первыми).
 #   3. Слоты дня заполняются жадно: при равенстве — язык, которого сегодня ещё нет, затем игра, которой сегодня ещё нет
 #      (в каждом дне — все языки и все игры).
 #   4. Время публикации — вечер в стране языка (publish_at, UTC): видео грузятся заранее как private с отложенной публикацией.
@@ -17,12 +17,13 @@ import json, os, sys, datetime as dt
 args = sys.argv[1:]; DAYS = int(args[0]) if args and args[0].isdigit() else 30
 START = dt.date.fromisoformat(args[args.index("--start") + 1]) if "--start" in args else dt.date.today() + dt.timedelta(days=1)
 PER_DAY = int(args[args.index("--per-day") + 1]) if "--per-day" in args else 10
-COURSE_ORDER = ["chess", "togyz", "oware", "mangala"]
+COURSE_ORDER = ["chess", "togyz", "oware", "mangala", "kalah"]
 LANG_ORDER = {   # главные языки игры — первыми
     "chess": ["ru", "en", "es", "fr", "tr", "kk", "uz", "ky"],
     "togyz": ["kk", "ru", "ky", "en", "uz", "tr", "es", "fr"],
     "oware": ["fr", "en", "ru", "kk", "es", "tr", "uz", "ky"],
-    "mangala": ["tr", "ru", "en", "kk", "uz", "ky", "es", "fr"]}
+    "mangala": ["tr", "ru", "en", "kk", "uz", "ky", "es", "fr"],
+    "kalah": ["en", "ru", "es", "fr", "tr", "kk", "uz", "ky"]}
 PUBLISH_UTC = {"ru": "15:00", "kk": "13:00", "uz": "14:00", "ky": "13:00", "tr": "16:00", "en": "17:00", "es": "17:00", "fr": "17:00"}
 
 V = json.load(open("videos.json"))["items"]
