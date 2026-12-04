@@ -19,10 +19,10 @@ START = dt.date.fromisoformat(args[args.index("--start") + 1]) if "--start" in a
 PER_DAY = int(args[args.index("--per-day") + 1]) if "--per-day" in args else 10
 COURSE_ORDER = ["chess", "togyz", "oware", "mangala", "kalah"]
 LANG_ORDER = {   # главные языки игры — первыми
-    "chess": ["ru", "en", "es", "fr", "tr", "kk", "uz", "ky"],
+    "chess": ["ru", "en", "es", "fr", "tr", "kk", "uz", "ky", "ko", "ur"],
     "togyz": ["kk", "ru", "ky", "en", "uz", "tr", "es", "fr", "ko", "ur"],
-    "oware": ["fr", "en", "ru", "kk", "es", "tr", "uz", "ky"],
-    "mangala": ["tr", "ru", "en", "kk", "uz", "ky", "es", "fr"],
+    "oware": ["fr", "en", "ru", "kk", "es", "tr", "uz", "ky", "ko", "ur"],
+    "mangala": ["tr", "ru", "en", "kk", "uz", "ky", "es", "fr", "ko", "ur"],
     "kalah": ["en", "ru", "es", "fr", "tr", "kk", "uz", "ky"]}
 PUBLISH_UTC = {"ru": "15:00", "kk": "13:00", "uz": "14:00", "ky": "13:00", "tr": "16:00", "en": "17:00", "es": "17:00", "fr": "17:00", "ko": "10:00", "ur": "14:00"}
 
