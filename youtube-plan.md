@@ -2,7 +2,7 @@
 
 Потоков (курс·язык): 39. В плане 300 видео на 30 дн. Осталось после плана: 810.
 
-## 2026-12-04
+## 2026-12-05
 - chess · ru · урок 1/28 — Шахматы с нуля · Урок 1. Шахматная доска (публикация 15:00 UTC)
 - togyz · kk · урок 1/24 — Тоғызқұмалақ нөлден · 1-сабақ. Ойын, тақта және мақсат (публикация 13:00 UTC)
 - oware · fr · урок 1/28 — L’oware (awalé) de zéro · Leçon 1. Le plateau d’oware (публикация 17:00 UTC)
@@ -14,7 +14,7 @@
 - togyz · ko · урок 1/24 — 토그즈쿠말락 처음부터 · 1강. 게임, 보드, 그리고 목표 (публикация 10:00 UTC)
 - togyz · ur · урок 1/24 — توغیز قومالاق — ابتدا سے · سبق 1۔ کھیل، بورڈ اور مقصد (публикация 14:00 UTC)
 
-## 2026-12-05
+## 2026-12-06
 - chess · en · урок 1/28 — Chess from Scratch · Lesson 1. The chessboard (публикация 17:00 UTC)
 - togyz · ru · урок 1/24 — Тогызкумалак с нуля · Урок 1. Что за игра, доска и цель (публикация 15:00 UTC)
 - oware · kk · урок 1/28 — Овари нөлден · 1-сабақ. Овари тақтасы (публикация 13:00 UTC)
@@ -26,7 +26,7 @@
 - mangala · ru · урок 1/34 — Мангала с нуля · Урок 1. Доска мангалы (публикация 15:00 UTC)
 - kalah · fr · урок 1/30 — Le kalah (mancala) de zéro · Leçon 1. Le plateau du kalah (публикация 17:00 UTC)
 
-## 2026-12-06
+## 2026-12-07
 - chess · tr · урок 1/28 — Sıfırdan Satranç · Ders 1. Satranç tahtası (публикация 16:00 UTC)
 - togyz · en · урок 1/24 — Togyz Kumalak from Scratch · Lesson 1. The Game, the Board and the Goal (публикация 17:00 UTC)
 - oware · ru · урок 1/28 — Овари с нуля · Урок 1. Доска овари (публикация 15:00 UTC)
@@ -38,7 +38,7 @@
 - kalah · ru · урок 1/30 — Калах с нуля · Урок 1. Доска калаха (публикация 15:00 UTC)
 - oware · en · урок 1/28 — Oware from Scratch · Lesson 1. The oware board (публикация 17:00 UTC)
 
-## 2026-12-07
+## 2026-12-08
 - chess · kk · урок 1/28 — Шахмат нөлден · 1-сабақ. Шахмат тақтасы (публикация 13:00 UTC)
 - togyz · uz · урок 1/24 — Toʻqqiz qumaloq noldan · 1-dars. Oʻyin, taxta va maqsad (публикация 14:00 UTC)
 - oware · es · урок 1/28 — Oware desde cero · Lección 1. El tablero de oware (публикация 17:00 UTC)
@@ -50,7 +50,7 @@
 - mangala · es · урок 1/34 — Mangala desde cero · Lección 1. El tablero de mangala (публикация 17:00 UTC)
 - togyz · ru · урок 2/24 — Тогызкумалак с нуля · Урок 2. Ход: сеем камни (публикация 15:00 UTC)
 
-## 2026-12-08
+## 2026-12-09
 - chess · ru · урок 2/28 — Шахматы с нуля · Урок 2. Ладья (публикация 15:00 UTC)
 - togyz · kk · урок 2/24 — Тоғызқұмалақ нөлден · 2-сабақ. Жүріс: құмалақ себеміз (публикация 13:00 UTC)
 - oware · fr · урок 2/28 — L’oware (awalé) de zéro · Leçon 2. Le semis : comment on joue (публикация 17:00 UTC)
@@ -62,7 +62,7 @@
 - togyz · ko · урок 2/24 — 토그즈쿠말락 처음부터 · 2강. 돌 뿌리기 (публикация 10:00 UTC)
 - togyz · ur · урок 2/24 — توغیز قومالاق — ابتدا سے · سبق 2۔ گوٹیوں کی بوائی (публикация 14:00 UTC)
 
-## 2026-12-09
+## 2026-12-10
 - chess · en · урок 2/28 — Chess from Scratch · Lesson 2. The rook (публикация 17:00 UTC)
 - togyz · uz · урок 2/24 — Toʻqqiz qumaloq noldan · 2-dars. Toshlarni ekish (публикация 14:00 UTC)
 - oware · ru · урок 2/28 — Овари с нуля · Урок 2. Посев: как ходят (публикация 15:00 UTC)
@@ -74,7 +74,7 @@
 - mangala · ru · урок 2/34 — Мангала с нуля · Урок 2. Посев: первый камень остаётся дома (публикация 15:00 UTC)
 - kalah · fr · урок 2/30 — Le kalah (mancala) de zéro · Leçon 2. Le semis : toutes les graines, une à une (публикация 17:00 UTC)
 
-## 2026-12-10
+## 2026-12-11
 - chess · tr · урок 2/28 — Sıfırdan Satranç · Ders 2. Kale (публикация 16:00 UTC)
 - togyz · en · урок 2/24 — Togyz Kumalak from Scratch · Lesson 2. Sowing the Stones (публикация 17:00 UTC)
 - oware · kk · урок 2/28 — Овари нөлден · 2-сабақ. Себу: қалай жүреді (публикация 13:00 UTC)
@@ -86,7 +86,7 @@
 - oware · en · урок 2/28 — Oware from Scratch · Lesson 2. Sowing: how to move (публикация 17:00 UTC)
 - kalah · tr · урок 2/30 — Sıfırdan Kalah (Mankala) · Ders 2. Dağıtma: bütün taşlar birer birer (публикация 16:00 UTC)
 
-## 2026-12-11
+## 2026-12-12
 - chess · kk · урок 2/28 — Шахмат нөлден · 2-сабақ. Тура (публикация 13:00 UTC)
 - togyz · fr · урок 2/24 — Le togyz kumalak de zéro · Leçon 2. Semer les pierres (публикация 17:00 UTC)
 - oware · es · урок 2/28 — Oware desde cero · Lección 2. La siembra: cómo se juega (публикация 17:00 UTC)
@@ -98,7 +98,7 @@
 - kalah · ru · урок 3/30 — Калах с нуля · Урок 3. Где ляжет последний камень (публикация 15:00 UTC)
 - togyz · ko · урок 3/24 — 토그즈쿠말락 처음부터 · 3강. 돌이 하나뿐일 때 (публикация 10:00 UTC)
 
-## 2026-12-12
+## 2026-12-13
 - chess · ru · урок 3/28 — Шахматы с нуля · Урок 3. Слон (публикация 15:00 UTC)
 - togyz · kk · урок 3/24 — Тоғызқұмалақ нөлден · 3-сабақ. Құмалақ біреу болса (публикация 13:00 UTC)
 - oware · fr · урок 3/28 — L’oware (awalé) de zéro · Leçon 3. Les graines passent chez l’adversaire (публикация 17:00 UTC)
@@ -110,7 +110,7 @@
 - togyz · ur · урок 3/24 — توغیز قومالاق — ابتدا سے · سبق 3۔ جب صرف ایک گوٹی ہو (публикация 14:00 UTC)
 - mangala · ru · урок 3/34 — Мангала с нуля · Урок 3. Один камень уходит целиком (публикация 15:00 UTC)
 
-## 2026-12-13
+## 2026-12-14
 - chess · en · урок 3/28 — Chess from Scratch · Lesson 3. The bishop (публикация 17:00 UTC)
 - togyz · ru · урок 3/24 — Тогызкумалак с нуля · Урок 3. Если камень один (публикация 15:00 UTC)
 - oware · kk · урок 3/28 — Овари нөлден · 3-сабақ. Тастар қарсыласқа кетеді (публикация 13:00 UTC)
@@ -122,7 +122,7 @@
 - mangala · en · урок 3/34 — Mangala from Scratch · Lesson 3. A single stone moves on (публикация 17:00 UTC)
 - kalah · fr · урок 3/30 — Le kalah (mancala) de zéro · Leçon 3. Où tombe la dernière graine (публикация 17:00 UTC)
 
-## 2026-12-14
+## 2026-12-15
 - chess · tr · урок 3/28 — Sıfırdan Satranç · Ders 3. Fil (публикация 16:00 UTC)
 - togyz · en · урок 3/24 — Togyz Kumalak from Scratch · Lesson 3. When There's Only One Stone (публикация 17:00 UTC)
 - oware · ru · урок 3/28 — Овари с нуля · Урок 3. Камни уходят к сопернику (публикация 15:00 UTC)
@@ -134,7 +134,7 @@
 - kalah · tr · урок 3/30 — Sıfırdan Kalah (Mankala) · Ders 3. Son taş nereye düşer (публикация 16:00 UTC)
 - oware · en · урок 3/28 — Oware from Scratch · Lesson 3. Seeds go over to the opponent (публикация 17:00 UTC)
 
-## 2026-12-15
+## 2026-12-16
 - chess · kk · урок 3/28 — Шахмат нөлден · 3-сабақ. Піл (публикация 13:00 UTC)
 - togyz · uz · урок 3/24 — Toʻqqiz qumaloq noldan · 3-dars. Uyachada bitta tosh boʻlsa (публикация 14:00 UTC)
 - oware · es · урок 3/28 — Oware desde cero · Lección 3. Las semillas pasan al rival (публикация 17:00 UTC)
@@ -146,7 +146,7 @@
 - togyz · ru · урок 4/24 — Тогызкумалак с нуля · Урок 4. Куда упадёт последний камень (публикация 15:00 UTC)
 - togyz · ko · урок 4/24 — 토그즈쿠말락 처음부터 · 4강. 마지막 돌이 떨어지는 곳 (публикация 10:00 UTC)
 
-## 2026-12-16
+## 2026-12-17
 - chess · ru · урок 4/28 — Шахматы с нуля · Урок 4. Ферзь (публикация 15:00 UTC)
 - togyz · kk · урок 4/24 — Тоғызқұмалақ нөлден · 4-сабақ. Соңғы құмалақ қайда түседі (публикация 13:00 UTC)
 - oware · fr · урок 4/28 — L’oware (awalé) de zéro · Leçon 4. Le long coup : 12 graines ou plus (публикация 17:00 UTC)
@@ -158,7 +158,7 @@
 - togyz · ur · урок 4/24 — توغیز قومالاق — ابتدا سے · سبق 4۔ آخری گوٹی کہاں گرتی ہے (публикация 14:00 UTC)
 - mangala · ru · урок 4/34 — Мангала с нуля · Урок 4. Где ляжет последний камень (публикация 15:00 UTC)
 
-## 2026-12-17
+## 2026-12-18
 - chess · es · урок 4/28 — Ajedrez desde cero · Lección 4. La dama (публикация 17:00 UTC)
 - togyz · en · урок 4/24 — Togyz Kumalak from Scratch · Lesson 4. Where the Last Stone Lands (публикация 17:00 UTC)
 - oware · ru · урок 4/28 — Овари с нуля · Урок 4. Длинный ход: 12 камней и больше (публикация 15:00 UTC)
@@ -170,7 +170,7 @@
 - mangala · en · урок 4/34 — Mangala from Scratch · Lesson 4. Where the last stone lands (публикация 17:00 UTC)
 - kalah · ru · урок 4/30 — Калах с нуля · Урок 4. Через свой калах — к сопернику (публикация 15:00 UTC)
 
-## 2026-12-18
+## 2026-12-19
 - chess · fr · урок 4/28 — Les échecs de zéro · Leçon 4. La dame (публикация 17:00 UTC)
 - togyz · tr · урок 4/24 — Sıfırdan Togızkumalak · Ders 4. Son taş nereye düşer (публикация 16:00 UTC)
 - oware · en · урок 4/28 — Oware from Scratch · Lesson 4. The long move: 12 seeds or more (публикация 17:00 UTC)
@@ -182,7 +182,7 @@
 - oware · kk · урок 4/28 — Овари нөлден · 4-сабақ. Ұзын жүріс: 12 тас және одан көп (публикация 13:00 UTC)
 - chess · uz · урок 4/28 — Shaxmat noldan · 4-dars. Farzin (публикация 14:00 UTC)
 
-## 2026-12-19
+## 2026-12-20
 - chess · ky · урок 4/28 — Шахмат нөлдөн · 4-сабак. Ферзь (публикация 13:00 UTC)
 - togyz · fr · урок 4/24 — Le togyz kumalak de zéro · Leçon 4. Où tombe la dernière pierre (публикация 17:00 UTC)
 - oware · es · урок 4/28 — Oware desde cero · Lección 4. La jugada larga: 12 semillas o más (публикация 17:00 UTC)
@@ -194,7 +194,7 @@
 - togyz · kk · урок 5/24 — Тоғызқұмалақ нөлден · 5-сабақ. Үлкен отау: құмалақтар шеңбер айналады (публикация 13:00 UTC)
 - chess · uz · урок 5/28 — Shaxmat noldan · 5-dars. Shoh (публикация 14:00 UTC)
 
-## 2026-12-20
+## 2026-12-21
 - chess · en · урок 5/28 — Chess from Scratch · Lesson 5. The king (публикация 17:00 UTC)
 - togyz · ru · урок 5/24 — Тогызкумалак с нуля · Урок 5. Большая лунка: камни обходят круг (публикация 15:00 UTC)
 - oware · fr · урок 5/28 — L’oware (awalé) de zéro · Leçon 5. Première prise : 2 ou 3 (публикация 17:00 UTC)
@@ -206,7 +206,7 @@
 - togyz · ko · урок 5/24 — 토그즈쿠말락 처음부터 · 5강. 큰 칸: 한 바퀴 도는 돌 (публикация 10:00 UTC)
 - togyz · ur · урок 5/24 — توغیز قومالاق — ابتدا سے · سبق 5۔ بڑا خانہ: گوٹیاں چکر لگاتی ہیں (публикация 14:00 UTC)
 
-## 2026-12-21
+## 2026-12-22
 - chess · es · урок 5/28 — Ajedrez desde cero · Lección 5. El rey (публикация 17:00 UTC)
 - togyz · en · урок 5/24 — Togyz Kumalak from Scratch · Lesson 5. A Big Pit: Stones Go Around (публикация 17:00 UTC)
 - oware · ru · урок 5/28 — Овари с нуля · Урок 5. Первое взятие: 2 или 3 (публикация 15:00 UTC)
@@ -218,7 +218,7 @@
 - mangala · ru · урок 5/34 — Мангала с нуля · Урок 5. Камень в казан по пути (публикация 15:00 UTC)
 - kalah · tr · урок 5/30 — Sıfırdan Kalah (Mankala) · Ders 5. Son taş kalaha — yine siz oynayın (публикация 16:00 UTC)
 
-## 2026-12-22
+## 2026-12-23
 - chess · fr · урок 5/28 — Les échecs de zéro · Leçon 5. Le roi (публикация 17:00 UTC)
 - togyz · tr · урок 5/24 — Sıfırdan Togızkumalak · Ders 5. Büyük kuyu: taşlar tur atar (публикация 16:00 UTC)
 - oware · en · урок 5/28 — Oware from Scratch · Lesson 5. First capture: 2 or 3 (публикация 17:00 UTC)
@@ -230,7 +230,7 @@
 - mangala · en · урок 5/34 — Mangala from Scratch · Lesson 5. A stone in the store on the way (публикация 17:00 UTC)
 - togyz · fr · урок 5/24 — Le togyz kumalak de zéro · Leçon 5. Un gros trou : les pierres font le tour (публикация 17:00 UTC)
 
-## 2026-12-23
+## 2026-12-24
 - oware · es · урок 5/28 — Oware desde cero · Lección 5. Primera captura: 2 o 3 (публикация 17:00 UTC)
 - mangala · ky · урок 5/34 — Мангала нөлдөн · 5-сабак. Жолдо казанга бир таш (публикация 13:00 UTC)
 - oware · tr · урок 5/28 — Sıfırdan Oware · Ders 5. İlk alma: 2 ya da 3 (публикация 16:00 UTC)
@@ -242,7 +242,7 @@
 - chess · uz · урок 6/28 — Shaxmat noldan · 6-dars. Ot (публикация 14:00 UTC)
 - togyz · ko · урок 6/24 — 토그즈쿠말락 처음부터 · 6강. 짝수면 — 잡기 (публикация 10:00 UTC)
 
-## 2026-12-24
+## 2026-12-25
 - chess · en · урок 6/28 — Chess from Scratch · Lesson 6. The knight (публикация 17:00 UTC)
 - togyz · ru · урок 6/24 — Тогызкумалак с нуля · Урок 6. Чётное — забираем (публикация 15:00 UTC)
 - oware · fr · урок 6/28 — L’oware (awalé) de zéro · Leçon 6. Quand il n’y a pas de prise (публикация 17:00 UTC)
@@ -254,7 +254,7 @@
 - togyz · ur · урок 6/24 — توغیز قومالاق — ابتدا سے · سبق 6۔ جفت — لے لیں (публикация 14:00 UTC)
 - mangala · ru · урок 6/34 — Мангала с нуля · Урок 6. Последний в казан — ходите ещё (публикация 15:00 UTC)
 
-## 2026-12-25
+## 2026-12-26
 - chess · es · урок 6/28 — Ajedrez desde cero · Lección 6. El caballo (публикация 17:00 UTC)
 - togyz · en · урок 6/24 — Togyz Kumalak from Scratch · Lesson 6. Even — Capture (публикация 17:00 UTC)
 - oware · ru · урок 6/28 — Овари с нуля · Урок 6. Когда взятия нет (публикация 15:00 UTC)
@@ -266,7 +266,7 @@
 - mangala · en · урок 6/34 — Mangala from Scratch · Lesson 6. Last stone in the store — move again (публикация 17:00 UTC)
 - kalah · ru · урок 6/30 — Калах с нуля · Урок 6. Лестница: все ходы «ещё» (публикация 15:00 UTC)
 
-## 2026-12-26
+## 2026-12-27
 - chess · fr · урок 6/28 — Les échecs de zéro · Leçon 6. Le cavalier (публикация 17:00 UTC)
 - togyz · tr · урок 6/24 — Sıfırdan Togızkumalak · Ders 6. Çift — alırsınız (публикация 16:00 UTC)
 - oware · en · урок 6/28 — Oware from Scratch · Lesson 6. When there is no capture (публикация 17:00 UTC)
@@ -278,7 +278,7 @@
 - mangala · ky · урок 6/34 — Мангала нөлдөн · 6-сабак. Акыркысы казанга — дагы жүрүңүз (публикация 13:00 UTC)
 - togyz · fr · урок 6/24 — Le togyz kumalak de zéro · Leçon 6. Pair — on prend (публикация 17:00 UTC)
 
-## 2026-12-27
+## 2026-12-28
 - oware · es · урок 6/28 — Oware desde cero · Lección 6. Cuando no hay captura (публикация 17:00 UTC)
 - mangala · fr · урок 6/34 — La mangala de zéro · Leçon 6. Dernière au grenier — rejouez (публикация 17:00 UTC)
 - oware · tr · урок 6/28 — Sıfırdan Oware · Ders 6. Alma olmadığında (публикация 16:00 UTC)
@@ -290,7 +290,7 @@
 - togyz · ky · урок 7/24 — Тогуз коргоол нөлдөн · 7-сабак. Утуп алуу жок болгондо (публикация 13:00 UTC)
 - togyz · ko · урок 7/24 — 토그즈쿠말락 처음부터 · 7강. 잡을 수 없을 때 (публикация 10:00 UTC)
 
-## 2026-12-28
+## 2026-12-29
 - chess · en · урок 7/28 — Chess from Scratch · Lesson 7. The pawn: moving, capturing, promotion (публикация 17:00 UTC)
 - togyz · ru · урок 7/24 — Тогызкумалак с нуля · Урок 7. Когда взятия нет (публикация 15:00 UTC)
 - oware · fr · урок 7/28 — L’oware (awalé) de zéro · Leçon 7. Une chaîne de prises (публикация 17:00 UTC)
@@ -302,7 +302,7 @@
 - togyz · ur · урок 7/24 — توغیز قومالاق — ابتدا سے · سبق 7۔ جب کچھ نہیں ملتا (публикация 14:00 UTC)
 - mangala · ru · урок 7/34 — Мангала с нуля · Урок 7. Цепочка лишних ходов (публикация 15:00 UTC)
 
-## 2026-12-29
+## 2026-12-30
 - chess · es · урок 7/28 — Ajedrez desde cero · Lección 7. El peón: avance, captura, coronación (публикация 17:00 UTC)
 - togyz · en · урок 7/24 — Togyz Kumalak from Scratch · Lesson 7. When There's No Capture (публикация 17:00 UTC)
 - oware · ru · урок 7/28 — Овари с нуля · Урок 7. Цепочка взятий (публикация 15:00 UTC)
@@ -314,7 +314,7 @@
 - togyz · tr · урок 7/24 — Sıfırdan Togızkumalak · Ders 7. Ne zaman alamazsınız (публикация 16:00 UTC)
 - kalah · ru · урок 7/30 — Калах с нуля · Урок 7. Цепочка: начинайте с ближней (публикация 15:00 UTC)
 
-## 2026-12-30
+## 2026-12-31
 - chess · fr · урок 7/28 — Les échecs de zéro · Leçon 7. Le pion : marche, prise, promotion (публикация 17:00 UTC)
 - togyz · es · урок 7/24 — Togyz kumalak desde cero · Lección 7. Cuando no hay captura (публикация 17:00 UTC)
 - oware · en · урок 7/28 — Oware from Scratch · Lesson 7. A chain of captures (публикация 17:00 UTC)
@@ -326,7 +326,7 @@
 - mangala · en · урок 7/34 — Mangala from Scratch · Lesson 7. A chain of extra moves (публикация 17:00 UTC)
 - oware · es · урок 7/28 — Oware desde cero · Lección 7. Cadena de capturas (публикация 17:00 UTC)
 
-## 2026-12-31
+## 2027-01-01
 - oware · tr · урок 7/28 — Sıfırdan Oware · Ders 7. Alma zinciri (публикация 16:00 UTC)
 - mangala · es · урок 7/34 — Mangala desde cero · Lección 7. Una cadena de jugadas extra (публикация 17:00 UTC)
 - mangala · fr · урок 7/34 — La mangala de zéro · Leçon 7. Coups supplémentaires en chaîne (публикация 17:00 UTC)
@@ -338,7 +338,7 @@
 - togyz · ko · урок 8/24 — 토그즈쿠말락 처음부터 · 8강. 표적: 가장 큰 잡기 (публикация 10:00 UTC)
 - togyz · ur · урок 8/24 — توغیز قومالاق — ابتدا سے · سبق 8۔ نشانے: سب سے زیادہ لینا (публикация 14:00 UTC)
 
-## 2027-01-01
+## 2027-01-02
 - chess · en · урок 8/28 — Chess from Scratch · Lesson 8. The starting position and chess notation (публикация 17:00 UTC)
 - togyz · ru · урок 8/24 — Тогызкумалак с нуля · Урок 8. Мишени: самое большое взятие (публикация 15:00 UTC)
 - oware · fr · урок 8/28 — L’oware (awalé) de zéro · Leçon 8. Où la chaîne se rompt (публикация 17:00 UTC)
@@ -350,7 +350,7 @@
 - mangala · ru · урок 8/34 — Мангала с нуля · Урок 8. Чётное у соперника — ваше (публикация 15:00 UTC)
 - kalah · fr · урок 8/30 — Le kalah (mancala) de zéro · Leçon 8. La prise : votre propre case vide (публикация 17:00 UTC)
 
-## 2027-01-02
+## 2027-01-03
 - chess · es · урок 8/28 — Ajedrez desde cero · Lección 8. La posición inicial y la notación (публикация 17:00 UTC)
 - togyz · en · урок 8/24 — Togyz Kumalak from Scratch · Lesson 8. Targets: the Biggest Capture (публикация 17:00 UTC)
 - oware · ru · урок 8/28 — Овари с нуля · Урок 8. Где рвётся цепочка (публикация 15:00 UTC)
