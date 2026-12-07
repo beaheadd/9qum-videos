@@ -59,6 +59,34 @@
    "playlist": "togyz-ru"
   },
   {
+   "date": "2026-12-07",
+   "publish_at": "now",
+   "priority": 5,
+   "course": "togyz",
+   "lang": "en",
+   "lesson": 25,
+   "of": 26,
+   "youtube_title": "Togyz Kumalak from Scratch · Lesson 25. Combinations (Part 1): How to Capture Stones?",
+   "description": "A combination is a series of moves that captures stones even when your opponent runs away. Three combinations in this lesson — each one brings your kazan to 82.\n\nIn this lesson:\n• from 5 stones — 2\n• from 7 stones — 3 or 4 (if you have no tuzdyk yet): the opponent gives a tuzdyk — 3, runs away — 4\n• from 8 stones — 4\n\nExercises for lesson 25 — at 9qum.com → Learn\nPlay Togyz Kumalak with people and AI: https://9qum.com\n\n← Lesson 24: Exam: a Game with a Plan\n→ Lesson 25 (Part 2): 10 → 6, 13 → 8, 16 → 10\n\n“Togyz Kumalak from Scratch” — short lessons, from the board and your first move to combinations. Your AI coach is Eldar from 9qum.\n\n#togyzkumalak #toguzkorgool #9qum #boardgame #combinations",
+   "video_url": "https://raw.githubusercontent.com/beaheadd/9qum-videos/main/togyz/en/25.mp4",
+   "cover_url": "https://raw.githubusercontent.com/beaheadd/9qum-videos/main/togyz/en/25.jpg",
+   "playlist": "togyz-en"
+  },
+  {
+   "date": "2026-12-07",
+   "publish_at": "now",
+   "priority": 6,
+   "course": "togyz",
+   "lang": "en",
+   "lesson": 26,
+   "of": 26,
+   "youtube_title": "Togyz Kumalak from Scratch · Lesson 25. Big Combinations (Part 2): 10 Stones out of 16!",
+   "description": "Big combinations: the opponent runs on every move, and we capture stones one after another — 82 in the kazan, victory.\n\nIn this lesson:\n• from 10 stones — 6\n• from 13 stones — 8\n• from 16 stones — 10\n\nExercises for lesson 25 — at 9qum.com → Learn\nPlay Togyz Kumalak with people and AI: https://9qum.com\n\n← Lesson 25 (Part 1): 5 → 2, 7 → 3/4, 8 → 4\n\n“Togyz Kumalak from Scratch” — short lessons, from the board and your first move to combinations. Your AI coach is Eldar from 9qum.\n\n#togyzkumalak #toguzkorgool #9qum #boardgame #combinations",
+   "video_url": "https://raw.githubusercontent.com/beaheadd/9qum-videos/main/togyz/en/26.mp4",
+   "cover_url": "https://raw.githubusercontent.com/beaheadd/9qum-videos/main/togyz/en/26.jpg",
+   "playlist": "togyz-en"
+  },
+  {
    "date": "2026-12-05",
    "publish_at": "2026-12-05T15:00:00Z",
    "course": "chess",
