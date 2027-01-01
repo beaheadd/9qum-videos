@@ -21163,22 +21163,6 @@
   {
    "course": "togyz_h",
    "lang": "kk",
-   "lesson": 4,
-   "lesson_id": "count_last",
-   "module": 2,
-   "title": "Соңғы құмалақ қайда түседі",
-   "youtube_title": "Тоғызқұмалақ үйрену · 4-сабақ. Соңғы құмалақ қайда түседі",
-   "description": "Мықты ойыншылар құмалақтарды ойша таратпайды — бір секундта санайды. Біз де солай үйренеміз.\n\nБұл сабақта:\n• формула: отау + құмалақ − 1\n• 9-дан көп болса — 9-ды азайтыңыз, бұл қарсыластың отауы\n• кері есеп — «көздеу»: отауға түсу үшін неше құмалақ керек\n\n4-сабақтың тапсырмалары — 9qum.com → Оқу\nТоғызқұмалақты адамдармен және ЖИ-мен ойнаңыз: https://9qum.com\n\n← 3-сабақ: Құмалақ біреу болса\n→ 5-сабақ: Үлкен отау: құмалақтар шеңбер айналады\n\n«Тоғызқұмалақ нөлден» — тақтадан және алғашқы жүрістен жоспармен ойынға дейінгі 24 қысқа сабақ. Сабақты 9qum ЖИ-жаттықтырушысы Эльдар жүргізеді.\n\n#тоғызқұмалақ #тогызкумалак #9qum #логикалықойындар #үстелойындары #оқу",
-   "duration_sec": 79.5,
-   "video_url": "https://raw.githubusercontent.com/beaheadd/9qum-videos/main/togyz_h/kk/04.mp4",
-   "cover_url": "https://raw.githubusercontent.com/beaheadd/9qum-videos/main/togyz_h/kk/04.jpg",
-   "video_bytes": 20527473,
-   "width": 1920,
-   "height": 1080
-  },
-  {
-   "course": "togyz_h",
-   "lang": "kk",
    "lesson": 5,
    "lesson_id": "full_circle",
    "module": 2,
@@ -21205,22 +21189,6 @@
    "video_url": "https://raw.githubusercontent.com/beaheadd/9qum-videos/main/togyz_h/kk/06.mp4",
    "cover_url": "https://raw.githubusercontent.com/beaheadd/9qum-videos/main/togyz_h/kk/06.jpg",
    "video_bytes": 16213567,
-   "width": 1920,
-   "height": 1080
-  },
-  {
-   "course": "togyz_h",
-   "lang": "kk",
-   "lesson": 9,
-   "lesson_id": "tuzdyk",
-   "module": 4,
-   "title": "Тұздық: дәл үшеу",
-   "youtube_title": "Тоғызқұмалақ үйрену · 9-сабақ. Тұздық: дәл үшеу",
-   "description": "Бүкіл ойын бойы сізді асырайтын отау бар. Ол — тұздық.\n\nБұл сабақта:\n• соңғы құмалақ қарсыласта дәл 3 етсе — отау сіздің тұздығыңыз\n• 3 құмалақ бірден қазанға\n• неге тұздық ұсақ алудан қымбат\n\n9-сабақтың тапсырмалары — 9qum.com → Оқу\nТоғызқұмалақты адамдармен және ЖИ-мен ойнаңыз: https://9qum.com\n\n← 8-сабақ: Нысаналар: ең үлкен алу\n→ 10-сабақ: Тұздық қалай жұмыс істейді (сіздікі және оныкі)\n\n«Тоғызқұмалақ нөлден» — тақтадан және алғашқы жүрістен жоспармен ойынға дейінгі 24 қысқа сабақ. Сабақты 9qum ЖИ-жаттықтырушысы Эльдар жүргізеді.\n\n#тоғызқұмалақ #тогызкумалак #9qum #логикалықойындар #үстелойындары #оқу",
-   "duration_sec": 67.7,
-   "video_url": "https://raw.githubusercontent.com/beaheadd/9qum-videos/main/togyz_h/kk/09.mp4",
-   "cover_url": "https://raw.githubusercontent.com/beaheadd/9qum-videos/main/togyz_h/kk/09.jpg",
-   "video_bytes": 19316616,
    "width": 1920,
    "height": 1080
   }
